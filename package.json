@@ -52,7 +52,7 @@
 		"yaml": "^2.8.0"
 	},
 	"engines": {
-		"node": ">=20.12"
+		"node": "^22.20.0 || >=24.5.0"
 	},
 	"publishConfig": {
 		"access": "public"
